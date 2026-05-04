@@ -1,0 +1,23 @@
+{
+  "data_root": "data/datasets/flickr8k",
+  "checkpoint_dir": "checkpoints/vit",
+  "image_size": 224,
+  "min_vocab_freq": 1,
+  "max_seq_len": 34,
+  "num_workers": 0,
+  "vit_model_name": "vit_large_patch16_224",
+  "freeze_encoder": true,
+  "decoder_dim": 512,
+  "nhead": 8,
+  "num_layers": 6,
+  "dim_feedforward": 2048,
+  "dropout": 0.12,
+  "weight_decay": 0.01,
+  "eta_min": 1e-6,
+  "seed": 42,
+  "max_samples": null,
+  "num_epochs": 50,
+  "batch_size": 64,
+  "lr": 2.6e-4,
+  "log_file": "train_v4.log"
+}
